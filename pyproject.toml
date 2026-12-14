@@ -26,7 +26,7 @@ classifiers = [
 keywords = ["snowflake", "connector", "sql", "warehouse", "data", "tabular", "helper"]
 dependencies = [
     "snowflake-connector-python[secure-local-storage]==4.8.0",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "tomli==2.4.1; python_version < '3.11'",
 ]
 
